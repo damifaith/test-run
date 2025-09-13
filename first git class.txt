@@ -1,1 +1,2 @@
 git init dami class
+git init folder
